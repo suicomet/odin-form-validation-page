@@ -1,0 +1,150 @@
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap);
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserat", sans-serif;
+}
+
+.main-div {
+    display: flex;
+}
+
+.left-side {
+    display: flex;
+    width: 36%;
+    height: 100vh;
+    background-image: url("images/win11lol.jpeg");
+    background-position: 57%;
+    background-repeat: no-repeat;
+    justify-content: center;
+}
+
+
+
+.title-logo {
+    display: flex;
+    background-color: rgb(0 0 0 / 60%);
+    width: 100%;
+    height: 100px;
+    margin-top: 200px;
+    justify-content: center;
+    gap: 10px;
+}
+
+.title-logo img {
+    background-size: cover;
+}
+
+.title-logo h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 60px;
+    color: white;
+    align-self: center;
+    flex-shrink: 0;
+}
+
+.right-side {
+    width: 64%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #eeede7
+}
+
+.right-text {
+    margin-top: 170px;
+    font-size: 20px;
+    max-width: 80%;
+    min-width: 70%;
+    margin-left: 40px;
+    line-height: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.div-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: rgba(255, 255, 255, 0.808);
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 5px;
+    /*border-bottom: 4px solid rgb(221, 218, 218);*/
+    box-shadow: 0px 3px 2px rgb(170, 169, 169)
+    }
+
+.div-form h3 {
+    padding-left: 40px;
+    padding-top: 20px;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+
+}
+
+.register-form input[type="text"], .register-form input[type="email"], .register-form input[type="password"], .register-form input[type="tel"] {
+    width: 200px;
+    height: 25px;
+    border-radius: 4px;
+    border-color: rgb(179, 176, 176);
+}
+
+.register-form input[type="text"]:focus, .register-form input[type="email"]:focus, .register-form input[type="tel"]:focus{
+    outline: none;
+    border: 2px solid blue;
+    box-shadow: 0px 0px 5px grey;
+}
+
+.register-form input[type="password"]:invalid {
+    border: 2px solid red;
+}
+
+.form-left{
+    display: flex;
+    flex-direction: column;
+    padding-left: 40px;
+    padding-bottom: 40px;
+}
+
+.form-right {
+    display: flex;
+    flex-direction: column;
+}
+
+.btn-submit {
+    margin-left: 40px;
+    width: 200px;
+    height: 50px;
+    margin-top: 40px;
+    background-color: rgb(101, 121, 236);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    border: none;
+    font-size: 20px;
+    font-weight: 900;
+    box-shadow: 0px 0px 10px grey;
+}
+
+.already-user {
+    margin-left: 40px;
+    margin-top: 15px;
+}
+
+.already-user a{
+    text-decoration: none;
+    color: rgb(101, 121, 236);
+    font-weight: 700;
+}
